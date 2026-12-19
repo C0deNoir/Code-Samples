@@ -14,7 +14,7 @@ One of them was launched on Steam. (Take a look if you want!)
 
 
 
-\[What The Flip?! on Steam](https://store.steampowered.com/app/4064550/What\_The\_Flip/)
+https://store.steampowered.com/app/4064550/What\_The\_Flip/
 
 
 
