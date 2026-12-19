@@ -14,7 +14,7 @@ One of them was launched on Steam. (Take a look if you want!)
 
 
 
-https://store.steampowered.com/app/4064550/What\_The\_Flip/
+\[What The Flip?! on Steam](https://store.steampowered.com/app/4064550/What\_The\_Flip/)
 
 
 
@@ -30,5 +30,13 @@ Any comments that begin with \[!] have been added by me (on 12/18/26) to explain
 
 
 
-Jackson Miller.
+Included Code Samples:
+
+
+
+GridComponent.cpp: 1st year, custom engine, generates a grid of tiles to place coins within.
+
+DraggableItem.cpp: 1st year, custom engine, a component that when attached to an object causes it to be able to be picked up by the mouse.
+
+ColliderLine.cpp: 2nd year, custom engine, a custom-made line collider component.
 
