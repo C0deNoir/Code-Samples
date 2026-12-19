@@ -2,7 +2,7 @@
 // 
 // File Name:    ColliderLine.cpp
 // Author(s):    Jackson Miller
-// Date Modified: 10/19/25
+// Date Last Modified: 2/8/26
 // 
 // Course: GAM200F25
 // � 2025 DigiPen (USA) Corporation 
