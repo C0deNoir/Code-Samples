@@ -18,13 +18,11 @@ https://store.steampowered.com/app/4064550/What\_The\_Flip/
 
 
 
-
-
-The files that can be found in this repository are hand-selected by me as some neat things I've done for game projects or some relatively high-quality work that I think exemplifies how I work.
+The files that can be found in this repository are hand-selected by me as some neat things I've done for game projects or some relatively high-quality work that I think exemplifies how I approach making games.
 
 
 
-All of these files were made 100% by me. These files are more rare for me than for most programmers, I assume. I usually lean into a supportive role and assist people where they need help/pair program with relative frequency.
+All of these files were made 100% by me. While I usually lean into a supportive role and assist people where they need help/pair program with relative frequency, I am capable of architecting and writing code from scratch.
 
 
 
