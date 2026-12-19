@@ -121,7 +121,8 @@ void DraggableItem::SetTileHolding(Tile* oldTile, Tile* newTile)
 		scene->SetObjectHeld(NULL);
 }
 
-
+// [!] This is bad design, but draggableItem also doubled as a slider for UI.
+// [!] Most of the functionality was the same, ideally this would be a subclass, not built into the main class.
 bool DraggableItem::SetSliderMode()
 {
 	if (lockAxis)

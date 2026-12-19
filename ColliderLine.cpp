@@ -18,7 +18,6 @@
 // [!] The answer I came to was pretty simple, but elegant.
 
 
-// [!] Header not provided here, there's not a lot to see in it.
 #include "ColliderLine.h"
 
 #include <tuple>
